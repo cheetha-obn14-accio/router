@@ -1,0 +1,9 @@
+a{
+  color: red; 
+  background-color: yellow;
+  border: 1px solid green;
+}
+
+.active{
+  background-color: black;
+}
